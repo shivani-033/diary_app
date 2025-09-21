@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head><title>Add Entry</title></head>
+<link rel="stylesheet" href="{{url_for('static' , filename = 'style.css')}}">
+<body>
+    <h1>Add Diary Entry</h1>
+    <form method="POST">
+        
+         {{ form.hidden_tag() }}
+        {{ form.name.label }}<br>
+        {{ form.content(rows=5, cols=40) }}<br><br>
+        {{ form.submit() }}
+    </form>
+</body>
+</html>
